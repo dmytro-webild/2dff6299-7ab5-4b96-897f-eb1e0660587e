@@ -257,19 +257,19 @@ export default function LandingPage() {
         {
 
 
-          title: "5-Star Ratings",
+          description: "5-Star Ratings",
           value: "98%",
         },
         {
 
 
-          title: "Happy Customers",
+          description: "Happy Customers",
           value: "100K+",
         },
         {
 
 
-          title: "Years in Business",
+          description: "Years in Business",
           value: "15+",
         },
       ]}
