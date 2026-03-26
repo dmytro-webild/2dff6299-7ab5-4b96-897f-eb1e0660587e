@@ -255,19 +255,19 @@ export default function LandingPage() {
       ]}
       kpiItems={[
         {
-          id: "kpi-1",
+
           icon: Star,
           title: "5-Star Ratings",
           value: "98%",
         },
         {
-          id: "kpi-2",
+
           icon: Sparkles,
           title: "Happy Customers",
           value: "100K+",
         },
         {
-          id: "kpi-3",
+
           icon: Award,
           title: "Years in Business",
           value: "15+",
